@@ -1,0 +1,19 @@
+@font-face {
+    font-family: Arial;
+    src: url(assets/fonts/Arial.ttf);
+}
+body {
+    font-family: Arial, sans-serif;
+}
+
+.accordion-item {
+    border-radius: var(--bs-accordion-border-radius);
+}
+
+.accordion-item:not(:first-of-type) {
+    border-top: var(--bs-accordion-border-width) solid var(--bs-accordion-border-color);
+}
+
+.accordion-button::after {
+    filter: brightness(0) invert(100);
+}

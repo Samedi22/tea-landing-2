@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="ru" xmlns="http://www.w3.org/1999/html">
+<head>
+    <meta charset="UTF-8">
+    <title>Tea landing</title>
+    <link rel="stylesheet" href="lib/bootstrap.min.css">
+    <link rel="stylesheet" href="styles/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body class="bg-white">
+<header class="bg-body-tertiary mb-5">
+    <nav class="navbar bg-1 p-3">
+        <section class="container-fluid">
+            <a class="fs-lg text-black text-decoration-none pe-4" href="#">Logo</a>
+            <button class="navbar-toggler d-lg-none" type="button"
+                    data-bs-toggle="offcanvas"
+                    data-bs-target="#teaMenu"
+                    aria-controls="teaMenu"
+                    aria-label="Открыть меню">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <article class="d-none d-lg-flex align-items-center justify-content-between flex-grow-1">
+                <ul class="list-inline mb-0">
+                    <li class="list-inline-item">
+                        <a class="text-black fs-md text-decoration-none p-3" href="#">Главная</a>
+                    </li>
+                    <li class="list-inline-item">
+                        <a class="text-body-secondary fs-md text-decoration-none p-3" href="#">Преимущества</a>
+                    </li>
+                    <li class="list-inline-item">
+                        <a class="text-body-secondary fs-md text-decoration-none p-3" href="#">Цены</a>
+                    </li>
+                    <li class="list-inline-item">
+                        <a class="text-body-secondary fs-md text-decoration-none p-3" href="#">Контакты</a>
+                    </li>
+                </ul>
+                <form class="d-flex align-items-center">
+                    <input type="text" class="form-control me-2" placeholder="Поиск чая">
+                    <button type="submit" class="btn btn-outline-primary">Найти</button>
+                </form>
+            </article>
+            <div class="offcanvas offcanvas-end d-lg-none" tabindex="-1"
+                 id="teaMenu" aria-labelledby="teaMenuLabel">
+                <div class="offcanvas-header">
+                    <h5 class="offcanvas-title" id="teaMenuLabel">Logo</h5>
+                    <button type="button" class="btn-close"
+                            data-bs-dismiss="offcanvas"
+                            aria-label="Закрыть"></button>
+                </div>
+                <div class="offcanvas-body">
+                    <ul class="navbar-nav mb-3">
+                        <li class="nav-item">
+                            <a class="nav-link text-black" href="#">Главная</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-body-secondary" href="#">Преимущества</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-body-secondary" href="#">Цены</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-body-secondary" href="#">Контакты</a>
+                        </li>
+                    </ul>
+                    <form class="d-flex align-items-center">
+                        <input type="text" class="form-control me-2" placeholder="Поиск чая">
+                        <button type="submit" class="btn btn-outline-primary">Найти</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </nav>
+</header>
+<section class="main-image pt-3">
+    <article class="container text-center">
+        <picture>
+            <img src="assets/images/image-main.png" class="rounded mx-auto d-block img-fluid" alt="Main-image-tea">
+        </picture>
+    </article>
+</section>
+<main class="container py-5">
+    <header class="text-center mb-4">
+        <h2 class="fw-bold h2">Наши чайные коллекции</h2>
+    </header>
+    <section class="row g-4" aria-label="Каталог чайных коллекций">
+        <article class="col-12 col-md-6 col-lg-4">
+            <section class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+                <figure class="p-4 d-flex align-items-center justify-content-center mb-0">
+                    <picture>
+                        <img src="assets/images/card1.png" class="img-fluid" alt="Детокс чай лайм">
+                    </picture>
+                </figure>
+                <article class="card-body d-flex flex-column p-4">
+                    <h2 class="card-title fw-bold mb-2 h5">Детокс чай лайм</h2>
+                    <p class="card-text text-secondary mb-4 flex-grow-1">
+                        Великолепный чай внесет в вашу жизнь яркие краски и вкус расслабления
+                    </p>
+                    <a href="#" class="btn btn-primary rounded-3 px-4 align-self-start">Подробнее</a>
+                </article>
+            </section>
+        </article>
+        <article class="col-12 col-md-6 col-lg-4">
+            <section class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+                <figure class="p-4 d-flex align-items-center justify-content-center mb-0">
+                    <picture>
+                        <img src="assets/images/card1.png" class="img-fluid" alt="Детокс чай лайм">
+                    </picture>
+                </figure>
+                <article class="card-body d-flex flex-column p-4">
+                    <h2 class="card-title fw-bold mb-2 h5">Детокс чай лайм</h2>
+                    <p class="card-text text-secondary mb-4 flex-grow-1">
+                        Великолепный чай внесет в вашу жизнь яркие краски и вкус расслабления
+                    </p>
+                    <a href="#" class="btn btn-primary rounded-3 px-4 align-self-start">Подробнее</a>
+                </article>
+            </section>
+        </article>
+        <article class="col-12 col-md-6 col-lg-4">
+            <section class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+                <figure class="p-4 d-flex align-items-center justify-content-center mb-0">
+                    <picture>
+                        <img src="assets/images/card1.png" class="img-fluid" alt="Детокс чай лайм">
+                    </picture>
+                </figure>
+                <article class="card-body d-flex flex-column p-4">
+                    <h2 class="card-title fw-bold mb-2 h5">Детокс чай лайм</h2>
+                    <p class="card-text text-secondary mb-4 flex-grow-1">
+                        Великолепный чай внесет в вашу жизнь яркие краски и вкус расслабления
+                    </p>
+                    <a href="#" class="btn btn-primary rounded-3 px-4 align-self-start">Подробнее</a>
+                </article>
+            </section>
+        </article>
+        <article class="col-12 col-md-6 col-lg-4">
+            <section class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+                <figure class="p-4 d-flex align-items-center justify-content-center mb-0">
+                    <picture>
+                        <img src="assets/images/card1.png" class="img-fluid" alt="Детокс чай лайм">
+                    </picture>
+                </figure>
+                <article class="card-body d-flex flex-column p-4">
+                    <h2 class="card-title fw-bold mb-2 h5">Детокс чай лайм</h2>
+                    <p class="card-text text-secondary mb-4 flex-grow-1">
+                        Великолепный чай внесет в вашу жизнь яркие краски и вкус расслабления
+                    </p>
+                    <a href="#" class="btn btn-primary rounded-3 px-4 align-self-start">Подробнее</a>
+                </article>
+            </section>
+        </article>
+        <article class="col-12 col-md-6 col-lg-4">
+            <section class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+                <figure class="p-4 d-flex align-items-center justify-content-center mb-0">
+                    <picture>
+                        <img src="assets/images/card1.png" class="img-fluid" alt="Детокс чай лайм">
+                    </picture>
+                </figure>
+                <article class="card-body d-flex flex-column p-4">
+                    <h2 class="card-title fw-bold mb-2 h5">Детокс чай лайм</h2>
+                    <p class="card-text text-secondary mb-4 flex-grow-1">
+                        Великолепный чай внесет в вашу жизнь яркие краски и вкус расслабления
+                    </p>
+                    <a href="#" class="btn btn-primary rounded-3 px-4 align-self-start">Подробнее</a>
+                </article>
+            </section>
+        </article>
+        <article class="col-12 col-md-6 col-lg-4">
+            <section class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+                <figure class="p-4 d-flex align-items-center justify-content-center mb-0">
+                    <picture>
+                        <img src="assets/images/card1.png" class="img-fluid" alt="Детокс чай лайм">
+                    </picture>
+                </figure>
+                <article class="card-body d-flex flex-column p-4">
+                    <h2 class="card-title fw-bold mb-2 h5">Детокс чай лайм</h2>
+                    <p class="card-text text-secondary mb-4 flex-grow-1">
+                        Великолепный чай внесет в вашу жизнь яркие краски и вкус расслабления
+                    </p>
+                    <a href="#" class="btn btn-primary rounded-3 px-4 align-self-start">Подробнее</a>
+                </article>
+            </section>
+        </article>
+    </section>
+</main>
+<section class="container py-3">
+    <header class="text-center mb-5">
+        <h2 class="fw-bold h2">Ответы на часто задаваемые вопросы</h2>
+    </header>
+    <section class="accordion w-75 mx-auto" id="accordionPanelsStayOpenExample">
+        <article class="accordion-item mb-3 rounded-3 overflow-hidden">
+            <h3 class="accordion-header">
+                <button class="accordion-button bg-primary fw-bold text-white" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#panelsStayOpen-collapseOne" aria-expanded="true"
+                        aria-controls="panelsStayOpen-collapseOne">
+                    Собираете ли вы подарочные боксы?
+                </button>
+            </h3>
+            <section id="panelsStayOpen-collapseOne" class="accordion-collapse collapse show">
+                <article class="accordion-body">
+                    Да, у нас есть такая услуга. Мы можем собрать подарочный бокс на любой вкус, объем и стоимость!
+                </article>
+            </section>
+        </article>
+        <div class="accordion-item mb-3 rounded-3 overflow-hidden">
+            <h3 class="accordion-header">
+                <button class="accordion-button collapsed bg-primary fw-bold text-white" type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#panelsStayOpen-collapseTwo" aria-expanded="false"
+                        aria-controls="panelsStayOpen-collapseTwo">
+                    Сколько у вас разновидностей чая?
+                </button>
+            </h3>
+        </div>
+        <div class="accordion-item mb-3 rounded-3 overflow-hidden">
+            <h3 class="accordion-header">
+                <button class="accordion-button collapsed bg-primary fw-bold text-white" type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#panelsStayOpen-collapseTwo" aria-expanded="false"
+                        aria-controls="panelsStayOpen-collapseTwo">
+                    В какой срок осуществляется доставка?
+                </button>
+            </h3>
+        </div>
+        <div class="accordion-item mb-3 rounded-3 overflow-hidden">
+            <h3 class="accordion-header">
+                <button class="accordion-button collapsed bg-primary fw-bold text-white" type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#panelsStayOpen-collapseTwo" aria-expanded="false"
+                        aria-controls="panelsStayOpen-collapseTwo">
+                    У вас обновляется ассортимент?
+                </button>
+            </h3>
+        </div>
+        <div class="accordion-item rounded-3 overflow-hidden">
+            <h3 class="accordion-header">
+                <button class="accordion-button collapsed bg-primary fw-bold text-white" type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#panelsStayOpen-collapseTwo" aria-expanded="false"
+                        aria-controls="panelsStayOpen-collapseTwo">
+                    Какого объема у вас пачки чая?
+                </button>
+            </h3>
+        </div>
+    </section>
+</section>
+<section class="container py-5">
+    <header class="text-center mb-5">
+        <h2 class="fw-bold h2">Сделать заказ</h2>
+    </header>
+    <form class="row g-3 mx-auto w-50">
+        <article class="col-md-4">
+            <label for="inputName" class="form-label text-black">Имя</label>
+            <input type="text" class="form-control" id="inputName">
+        </article>
+        <article class="col-md-4">
+            <label for="inputSurname" class="form-label text-black">Фамилия</label>
+            <input type="text" class="form-control" id="inputSurname">
+        </article>
+        <article class="col-md-4">
+            <label for="inputPhone" class="form-label text-black">Телефон</label>
+            <input type="tel" class="form-control" id="inputPhone">
+        </article>
+        <article class="col-md-6">
+            <label for="inputCountry" class="form-label text-black">Страна</label>
+            <input type="text" class="form-control" id="inputCountry">
+        </article>
+        <article class="col-md-6">
+            <label for="inputIndex" class="form-label text-black">Индекс</label>
+            <input type="text" class="form-control" id="inputIndex">
+        </article>
+        <article class="col-md-12 pb-3">
+            <label for="inputAddress" class="form-label text-black">Адрес</label>
+            <input type="text" class="form-control" id="inputAddress">
+        </article>
+        <article class="col-md-12 pb-5">
+            <button type="submit" class="btn btn-primary px-5">Отправить</button>
+        </article>
+    </form>
+</section>
+<footer class="bg-body-tertiary py-3">
+    <section class="container-fluid">
+        <span class="navbar-text text-body-secondary px-2">
+            Все права защищены
+        </span>
+    </section>
+</footer>
+<script src="lib/bootstrap.bundle.min.js"></script>
+</body>
+</html>
